@@ -4,6 +4,7 @@ from apps.accounts.models import User
 from django.db import models
 
 class Komentar(models.Model):
+    comment_id = models.CharField(max_length=100, blank=True, null=True, db_index=True)
     post_id = models.CharField(max_length=100, blank=True, null=True)
     caption = models.TextField(blank=True, null=True)
     username = models.CharField(max_length=150, blank=True, null=True)
