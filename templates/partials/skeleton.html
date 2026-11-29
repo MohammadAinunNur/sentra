@@ -1,0 +1,201 @@
+<!-- ============================================================
+     SKELETON SCREEN PLACEHOLDER (SENTRA UI)
+     Ditampilkan saat halaman memuat data (loading state)
+     ============================================================ -->
+<div id="sentraSkeleton" class="skeleton-container" aria-hidden="true" style="display: block; opacity: 1;">
+  
+  <!-- ROW 1: STAT CARDS SKELETON (4 KARTU SEPERTI DESAIN DASHBOARD) -->
+  <div class="grid grid-4" style="margin-bottom: 20px;">
+    <!-- Skeleton Stat Card 1 -->
+    <div class="skeleton-card skeleton-stat-card">
+      <div style="flex: 1; padding-right: 14px;">
+        <div class="skeleton-line skeleton-shimmer" style="width: 48%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 70%; height: 26px; border-radius: 8px; margin-top: 6px;"></div>
+      </div>
+      <div class="skeleton-circle skeleton-shimmer"></div>
+    </div>
+
+    <!-- Skeleton Stat Card 2 -->
+    <div class="skeleton-card skeleton-stat-card">
+      <div style="flex: 1; padding-right: 14px;">
+        <div class="skeleton-line skeleton-shimmer" style="width: 52%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 65%; height: 26px; border-radius: 8px; margin-top: 6px;"></div>
+      </div>
+      <div class="skeleton-circle skeleton-shimmer"></div>
+    </div>
+
+    <!-- Skeleton Stat Card 3 -->
+    <div class="skeleton-card skeleton-stat-card">
+      <div style="flex: 1; padding-right: 14px;">
+        <div class="skeleton-line skeleton-shimmer" style="width: 45%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 60%; height: 26px; border-radius: 8px; margin-top: 6px;"></div>
+      </div>
+      <div class="skeleton-circle skeleton-shimmer"></div>
+    </div>
+
+    <!-- Skeleton Stat Card 4 -->
+    <div class="skeleton-card skeleton-stat-card">
+      <div style="flex: 1; padding-right: 14px;">
+        <div class="skeleton-line skeleton-shimmer" style="width: 55%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 72%; height: 26px; border-radius: 8px; margin-top: 6px;"></div>
+      </div>
+      <div class="skeleton-circle skeleton-shimmer"></div>
+    </div>
+  </div>
+
+  <!-- ROW 2: CHARTS & TOPICS ROW (TREN, KOMPOSISI, TOPIK) -->
+  <div class="skeleton-grid-charts">
+    <!-- Skeleton Chart 1: Tren Sentimen -->
+    <div class="skeleton-card">
+      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+        <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 38%; height: 14px; border-radius: 6px;"></div>
+      </div>
+      <div class="skeleton-chart-box skeleton-shimmer" style="height: 200px;"></div>
+    </div>
+
+    <!-- Skeleton Chart 2: Komposisi Donut -->
+    <div class="skeleton-card">
+      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+        <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 45%; height: 14px; border-radius: 6px;"></div>
+      </div>
+      <div style="display: flex; justify-content: center; align-items: center; height: 150px;">
+        <div class="skeleton-shimmer" style="width: 120px; height: 120px; border-radius: 50%;"></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px;">
+        <div class="skeleton-shimmer" style="height: 10px; width: 85%; border-radius: 5px;"></div>
+        <div class="skeleton-shimmer" style="height: 10px; width: 70%; border-radius: 5px;"></div>
+      </div>
+    </div>
+
+    <!-- Skeleton Topic Bars -->
+    <div class="skeleton-card">
+      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+        <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 55%; height: 14px; border-radius: 6px;"></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 14px;">
+        <div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+            <div class="skeleton-shimmer" style="width: 40%; height: 10px;"></div>
+            <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+          </div>
+          <div class="skeleton-shimmer" style="width: 100%; height: 8px; border-radius: 4px;"></div>
+        </div>
+        <div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+            <div class="skeleton-shimmer" style="width: 35%; height: 10px;"></div>
+            <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+          </div>
+          <div class="skeleton-shimmer" style="width: 100%; height: 8px; border-radius: 4px;"></div>
+        </div>
+        <div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+            <div class="skeleton-shimmer" style="width: 48%; height: 10px;"></div>
+            <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+          </div>
+          <div class="skeleton-shimmer" style="width: 100%; height: 8px; border-radius: 4px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROW 3: TABEL MENTIONS & CRITICAL LIST -->
+  <div class="skeleton-grid-bottom">
+    <!-- Skeleton Table Card -->
+    <div class="skeleton-card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+        <div style="display: flex; align-items: center; gap: 8px; width: 40%;">
+          <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px;"></div>
+          <div class="skeleton-shimmer" style="width: 60%; height: 14px; border-radius: 6px;"></div>
+        </div>
+        <div class="skeleton-shimmer" style="width: 160px; height: 28px; border-radius: 6px;"></div>
+      </div>
+
+      <!-- Table Header Placeholder -->
+      <div style="display: flex; gap: 14px; padding: 10px 0; border-bottom: 2px solid #e2e8f0; margin-bottom: 8px;">
+        <div class="skeleton-shimmer" style="width: 12%; height: 10px;"></div>
+        <div class="skeleton-shimmer" style="width: 20%; height: 10px;"></div>
+        <div class="skeleton-shimmer" style="width: 40%; height: 10px;"></div>
+        <div class="skeleton-shimmer" style="width: 14%; height: 10px;"></div>
+        <div class="skeleton-shimmer" style="width: 14%; height: 10px;"></div>
+      </div>
+
+      <!-- Table Row Placeholders (5 Baris) -->
+      <div class="skeleton-table-row">
+        <div class="skeleton-shimmer" style="width: 24px; height: 24px; border-radius: 50%;"></div>
+        <div class="skeleton-shimmer" style="width: 18%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 45%; height: 11px;"></div>
+        <div class="skeleton-shimmer skeleton-pill"></div>
+        <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+      </div>
+      <div class="skeleton-table-row">
+        <div class="skeleton-shimmer" style="width: 24px; height: 24px; border-radius: 50%;"></div>
+        <div class="skeleton-shimmer" style="width: 22%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 38%; height: 11px;"></div>
+        <div class="skeleton-shimmer skeleton-pill"></div>
+        <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+      </div>
+      <div class="skeleton-table-row">
+        <div class="skeleton-shimmer" style="width: 24px; height: 24px; border-radius: 50%;"></div>
+        <div class="skeleton-shimmer" style="width: 16%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 50%; height: 11px;"></div>
+        <div class="skeleton-shimmer skeleton-pill"></div>
+        <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+      </div>
+      <div class="skeleton-table-row">
+        <div class="skeleton-shimmer" style="width: 24px; height: 24px; border-radius: 50%;"></div>
+        <div class="skeleton-shimmer" style="width: 20%; height: 11px;"></div>
+        <div class="skeleton-shimmer" style="width: 42%; height: 11px;"></div>
+        <div class="skeleton-shimmer skeleton-pill"></div>
+        <div class="skeleton-shimmer" style="width: 15%; height: 10px;"></div>
+      </div>
+    </div>
+
+    <!-- Skeleton Critical Mentions Card -->
+    <div class="skeleton-card">
+      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+        <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 50%; height: 14px; border-radius: 6px;"></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <div style="display: flex; gap: 10px;">
+          <div class="skeleton-shimmer" style="width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;"></div>
+          <div style="flex: 1;">
+            <div class="skeleton-shimmer" style="width: 40%; height: 11px; margin-bottom: 6px;"></div>
+            <div class="skeleton-shimmer" style="width: 90%; height: 10px;"></div>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <div class="skeleton-shimmer" style="width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;"></div>
+          <div style="flex: 1;">
+            <div class="skeleton-shimmer" style="width: 35%; height: 11px; margin-bottom: 6px;"></div>
+            <div class="skeleton-shimmer" style="width: 85%; height: 10px;"></div>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <div class="skeleton-shimmer" style="width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;"></div>
+          <div style="flex: 1;">
+            <div class="skeleton-shimmer" style="width: 45%; height: 11px; margin-bottom: 6px;"></div>
+            <div class="skeleton-shimmer" style="width: 80%; height: 10px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skeleton Mini Action/SLA Card -->
+    <div class="skeleton-card">
+      <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+        <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 40%; height: 14px; border-radius: 6px;"></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <div class="skeleton-shimmer" style="width: 100%; height: 42px; border-radius: 8px;"></div>
+        <div class="skeleton-shimmer" style="width: 100%; height: 42px; border-radius: 8px;"></div>
+        <div class="skeleton-shimmer" style="width: 100%; height: 42px; border-radius: 8px;"></div>
+      </div>
+    </div>
+  </div>
+
+</div>

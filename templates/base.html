@@ -35,6 +35,12 @@
         </div>
         
         <div style="display: flex; align-items: center; gap: 14px;">
+          <!-- Tombol Simulasi Skeleton Loading Screen -->
+          <button type="button" id="btnPreviewSkeleton" class="topbar-skeleton-demo-btn" title="Klik untuk simulasi melihat efek Skeleton Screen">
+            <i class="fa-solid fa-wand-magic-sparkles" style="color: var(--blue);"></i>
+            <span>Demo Skeleton</span>
+          </button>
+
           <!-- Filter Tanggal & Komentar Topbar -->
           <div class="dropdown-wrapper" id="dateFilterWrapper" style="position: relative;">
             <button type="button" id="dateFilterBtn" class="topbar-dropdown-btn" title="Klik untuk memfilter tanggal & mencari komentar">
@@ -223,8 +229,13 @@
         <ul class="messages">{% for m in messages %}<li>{{ m }}</li>{% endfor %}</ul>
       {% endif %}
 
+      <!-- Skeleton Loading State Placeholder -->
+      {% include "partials/skeleton.html" %}
+
       <!-- Konten Utama Dashboard/Page -->
-      {% block content %}{% endblock %}
+      <div id="sentraMainContent" style="opacity: 0; transition: opacity 0.3s ease;">
+        {% block content %}{% endblock %}
+      </div>
     </main>
   </div>
 
@@ -369,6 +380,76 @@
           }
         });
       });
+
+      // ==========================================
+      // LOGIKA SKELETON SCREEN LOADING STATE
+      // ==========================================
+      const sentraSkeleton = document.getElementById("sentraSkeleton");
+      const sentraContent = document.getElementById("sentraMainContent");
+      const btnPreviewSkeleton = document.getElementById("btnPreviewSkeleton");
+
+      function hideSkeletonScreen() {
+        if (!sentraSkeleton || !sentraContent) return;
+        sentraSkeleton.style.opacity = "0";
+        setTimeout(function() {
+          sentraSkeleton.style.display = "none";
+          sentraContent.style.opacity = "1";
+        }, 220);
+      }
+
+      function showSkeletonScreen() {
+        if (!sentraSkeleton || !sentraContent) return;
+        sentraSkeleton.style.display = "block";
+        requestAnimationFrame(function() {
+          sentraSkeleton.style.opacity = "1";
+          sentraContent.style.opacity = "0";
+        });
+      }
+
+      // Sembunyikan skeleton secara halus setelah DOM siap
+      setTimeout(hideSkeletonScreen, 350);
+
+      // Tangani transisi saat navigasi di sidebar
+      const navLinks = document.querySelectorAll(".sidebar nav a");
+      navLinks.forEach(function(link) {
+        link.addEventListener("click", function(e) {
+          const href = this.getAttribute("href");
+          if (href && !href.startsWith("#") && !href.includes("logout") && !this.target) {
+            showSkeletonScreen();
+          }
+        });
+      });
+
+      // Tangani submit form filter untuk menampilkan skeleton
+      if (filterForm) {
+        filterForm.addEventListener("submit", function() {
+          showSkeletonScreen();
+        });
+      }
+
+      // Tombol Demo Skeleton On-Demand
+      if (btnPreviewSkeleton) {
+        btnPreviewSkeleton.addEventListener("click", function(e) {
+          e.preventDefault();
+          showSkeletonScreen();
+
+          let toast = document.getElementById("skeletonDemoToast");
+          if (!toast) {
+            toast = document.createElement("div");
+            toast.id = "skeletonDemoToast";
+            toast.className = "skeleton-demo-toast";
+            toast.innerHTML = '<i class="fa-solid fa-wand-magic-sparkles" style="color: #38bdf8; font-size: 1rem;"></i><span>Simulasi Skeleton Loading Screen aktif (2.5 detik)...</span>';
+            document.body.appendChild(toast);
+          } else {
+            toast.style.display = "flex";
+          }
+
+          setTimeout(function() {
+            hideSkeletonScreen();
+            if (toast) toast.style.display = "none";
+          }, 2500);
+        });
+      }
     });
   </script>
   
